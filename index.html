@@ -1,43 +1,192 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="ua" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>def-civ — Portfolio</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: system-ui, -apple-system, sans-serif;
-            background: #0f172a;
-            color: #f8fafc;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            text-align: center;
-        }
-        .card {
-            padding: 40px;
-            max-width: 500px;
-        }
-        h1 { font-size: 2.5rem; margin-bottom: 10px; }
-        p { color: #94a3b8; font-size: 1.1rem; }
-        .badge {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 6px 14px;
-            background: #1e293b;
-            border-radius: 999px;
-            font-size: 0.85rem;
-            color: #38bdf8;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="def-civ — Web Layout & Digital Specialist. Portfolio, responsive layout demo, photography, branding, UAV R&D.">
+  <title>def-civ — Web Layout & Digital Specialist</title>
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="card">
-        <h1>Привіт! Я def-civ 👋</h1>
-        <p>Це мій майбутній сайт-портфоліо. Хостинг працює!</p>
-        <div class="badge">🚀 GitHub Pages активовано</div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">def-civ<span>//</span></a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active" data-i18n="nav.home">Головна</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Про мене</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Портфоліо</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button class="text-btn" id="grid-toggle" type="button" aria-pressed="false" title="Show 12-column grid">
+          <span data-i18n="ctrl.grid">Сітка</span>
+        </button>
+        <button class="text-btn" id="lang-toggle" type="button" title="Switch language">UA</button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">☀</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
     </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill mono reveal">
+          <span class="status-dot"></span>
+          <span data-i18n="status">ВІДКРИТИЙ ДО ПРОПОЗИЦІЙ</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span data-i18n="hero.title1">Верстка, дизайн та</span>
+          <span class="accent" data-i18n="hero.title2">цифрові рішення</span>
+        </h1>
+
+        <p class="hero-sub reveal" data-i18n="hero.sub">
+          Web Layout & Digital Specialist. Поєдную чистий адаптивний код, візуальну культуру та інженерне мислення — від макета й контенту до готового сайту в мережі.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="projects.html" class="btn btn-primary" data-i18n="hero.cta1">Переглянути проєкти</a>
+          <a href="contact.html" class="btn btn-secondary" data-i18n="hero.cta2">Зв’язатися</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div>
+            <span class="stat-value" data-i18n="stat.1.v">4+</span>
+            <span class="stat-label" data-i18n="stat.1.l">Сфери експертизи</span>
+          </div>
+          <div>
+            <span class="stat-value" data-i18n="stat.2.v">HTML / CSS</span>
+            <span class="stat-label" data-i18n="stat.2.l">Ядро верстки</span>
+          </div>
+          <div>
+            <span class="stat-value" data-i18n="stat.3.v">UA / EN</span>
+            <span class="stat-label" data-i18n="stat.3.l">Мови інтерфейсу</span>
+          </div>
+          <div>
+            <span class="stat-value" data-i18n="stat.4.v">100%</span>
+            <span class="stat-label" data-i18n="stat.4.l">Адаптивність</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO GRID -->
+    <section class="bento-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 data-i18n="bento.title">Ключові компетенції</h2>
+          <span class="section-index" data-i18n="bento.index">01 / CORE MATRIX</span>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1 -->
+          <article class="bento-card span-7 reveal">
+            <div class="card-top">
+              <span class="card-tag" data-i18n="card1.tag">Layout & Frontend</span>
+              <span class="card-num">01</span>
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="card1.title">Семантична адаптивна верстка</h3>
+              <p data-i18n="card1.desc">Чистий HTML5, сучасний CSS (Grid, Flexbox, Custom Properties), плавні анімації, кросбраузерність та оптимізація швидкості. Цей сайт — живий приклад.</p>
+              <ul class="skill-list">
+                <li data-i18n="card1.s1">HTML5</li>
+                <li data-i18n="card1.s2">CSS Grid / Flex</li>
+                <li data-i18n="card1.s3">Responsive</li>
+                <li data-i18n="card1.s4">JavaScript</li>
+                <li data-i18n="card1.s5">SEO Basics</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bento-card span-5 accent-amber reveal">
+            <div class="card-top">
+              <span class="card-tag" data-i18n="card2.tag">Visual & Photo</span>
+              <span class="card-num">02</span>
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="card2.title">Фотографія, поліграфія, брендинг</h3>
+              <p data-i18n="card2.desc">Рекламна та репортажна зйомка, дизайн каталогів і поліграфії аж до бігбордів, візуальна ідентифікація бізнесу.</p>
+              <ul class="skill-list">
+                <li data-i18n="card2.s1">Photography</li>
+                <li data-i18n="card2.s2">Catalogs</li>
+                <li data-i18n="card2.s3">Billboards</li>
+                <li data-i18n="card2.s4">Branding</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bento-card span-5 reveal">
+            <div class="card-top">
+              <span class="card-tag" data-i18n="card3.tag">Management & Growth</span>
+              <span class="card-num">03</span>
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="card3.title">Керівництво та цифровий розвиток</h3>
+              <p data-i18n="card3.desc">Досвід керівника регіону в телекомунікаціях, запуск і наповнення сайтів, соцмережі, просування в пошукових системах.</p>
+              <ul class="skill-list">
+                <li data-i18n="card3.s1">Team Lead</li>
+                <li data-i18n="card3.s2">SEO</li>
+                <li data-i18n="card3.s3">SMM</li>
+                <li data-i18n="card3.s4">Content</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="bento-card span-7 accent-amber reveal">
+            <div class="card-top">
+              <span class="card-tag" data-i18n="card4.tag">Engineering & UAV R&D</span>
+              <span class="card-num">04</span>
+            </div>
+            <div class="card-body">
+              <h3 data-i18n="card4.title">Інженерія, БпЛА та R&D</h3>
+              <p data-i18n="card4.desc">Служба в ЗСУ, сертифікації пілота й техніка БпЛА, пілотування, розробка та виробництво. Стресостійкість, автономність і системне вирішення складних технічних задач.</p>
+              <ul class="skill-list">
+                <li data-i18n="card4.s1">UAV Pilot</li>
+                <li data-i18n="card4.s2">R&D</li>
+                <li data-i18n="card4.s3">Manufacturing</li>
+                <li data-i18n="card4.s4">Problem Solving</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Demo callout -->
+        <div class="demo-callout reveal">
+          <div>
+            <h3 class="mono" style="color: var(--accent); margin-bottom: 4px;" data-i18n="demo.title">Демонстрація верстки: 12-колонкова сітка</h3>
+            <p style="margin: 0;" data-i18n="demo.desc">Натисни кнопку «Сітка» у хедері, щоб побачити розмітку контейнера, колонок і поточний брейкпоінт.</p>
+          </div>
+          <button class="btn btn-secondary" id="demo-grid-btn" type="button" aria-pressed="false" data-i18n="demo.btn">Увімкнути сітку</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 def-civ — <span data-i18n="footer.rights">Сайт-візитка та демо верстки</span></span>
+      <span class="mono" data-i18n="footer.made">Зроблено з нуля на GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
